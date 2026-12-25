@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Клуб Димы Мацкевича</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Вместе проходим перемены. Первый сезон: 5 января – 5 апреля">
+<meta property="og:title" content="Клуб Димы Мацкевича">
+<meta property="og:description" content="Вместе проходим перемены. Первый сезон: 5 января – 5 апреля">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;600;800&family=Unbounded:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0f24);--ink:light-dark(#0d1230,#f1f3ff);--mute:light-dark(#50567a,#aeb5da);--line:light-dark(#d9dcec,#2b3156);--soft:light-dark(#e6ebff,#171e42);--card:light-dark(#fff,#0b0f24);--blue:#2746ff;--link:light-dark(#2746ff,#93a5ff);--hot:#ff6a4d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip;text-transform:lowercase}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+h1,h2{font-family:Unbounded,Manrope,sans-serif;font-weight:600;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(31px,4.3vw,56px);line-height:1.24}
+h2{font-size:clamp(26px,3.1vw,42px);line-height:1.18}
+h3{font-size:20px;line-height:1.3;font-weight:800}
+mark{background:var(--blue);color:#fff;border-radius:8px;padding:0 .16em .06em;margin-inline:-.04em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.mono{font:14px/1.5 "JetBrains Mono",monospace}
+.band{padding:clamp(56px,7.5vw,112px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.lead{color:var(--mute);max-width:60ch;margin-top:18px}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 24px;border-radius:9px;font:800 16px Manrope,sans-serif;text-decoration:none;border:1.5px solid var(--blue);background:var(--blue);color:#fff;cursor:pointer}
+.btn:hover{background:#1530d6}
+.btn.line{background:none;border-color:var(--mute);color:var(--ink)}.btn.line:hover{border-color:var(--link);color:var(--link)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:26px;min-height:72px}
+.logo{font:600 19px/1.2 "JetBrains Mono",monospace;letter-spacing:-.05em;color:var(--ink);text-decoration:none;margin-right:auto}
+.logo small{display:block;font:400 14px/1.3 Manrope,sans-serif;letter-spacing:0;color:var(--mute)}
+nav{display:flex;gap:24px}nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 0}nav a:hover{color:var(--link)}
+header .btn{min-height:44px;padding:0 18px;font-size:15px}
+.hero{padding-block:clamp(36px,5vw,72px)}
+.hero .in{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,80px);align-items:center}
+.hero .lead{font-size:18px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 20px}
+.pic{position:relative;background:var(--blue);border-radius:18px;padding:26px 26px 0;overflow:hidden}
+.pic::before{content:"";position:absolute;width:88%;aspect-ratio:1;border-radius:50%;background:var(--hot);left:-24%;bottom:-16%}
+.pic img{position:relative;display:block;width:78%;margin-left:auto;aspect-ratio:41/56;object-fit:cover;object-position:50% 0;border-radius:12px 12px 0 0}
+.tag{position:absolute;left:18px;bottom:20px;background:#fff;color:#0d1230;border-radius:12px;padding:12px 16px;line-height:1.35;font-size:15px}.tag b{display:block;font-size:17px}
+.rows{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,5vw,72px);margin-top:36px}
+.rows>div{border-top:1px solid var(--line);padding:24px 0 30px}.rows p{color:var(--mute);margin-top:8px;max-width:54ch}
+.month{background:var(--blue);color:#fff}.month .lead{color:#e0e5ff}
+.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px;list-style:none}
+.weeks li{background:#fff;color:#0d1230;border-radius:14px;padding:22px 20px 24px;display:flex;flex-direction:column;gap:10px}
+.weeks p{font-size:16px;line-height:1.5;color:#474d70}.weeks .mono{color:#2746ff;font-weight:600}
+.weeks svg{width:100%;height:84px;margin-bottom:4px;background:#e6ebff;border-radius:10px}
+.always{margin-top:14px;border:1.5px solid #ffffff80;border-radius:14px;padding:18px 20px;display:flex;flex-wrap:wrap;gap:6px 36px}
+.always b{margin-right:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);margin-top:44px}
+.phone{background:var(--soft);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:10px;height:372px;margin-bottom:24px;justify-content:center}
+.msg{background:var(--card);border-radius:4px 16px 16px 16px;padding:11px 15px;max-width:88%;font-size:15.5px;line-height:1.45;align-self:flex-start}
+.msg.me{align-self:flex-end;background:var(--blue);color:#fff;border-radius:16px 4px 16px 16px}
+.msg small{display:block;color:var(--link);font-size:13.5px;font-weight:800}
+.voice{display:flex;align-items:center;gap:12px;width:270px;max-width:88%}
+.play{flex:none;width:42px;height:42px;border-radius:50%;background:var(--blue);display:grid;place-items:center}
+.wave{display:flex;align-items:center;gap:3px;height:32px;flex:1}.wave i{flex:1;background:var(--link);border-radius:2px}
+.round{width:164px;aspect-ratio:1;border-radius:50%;border:4px solid var(--blue);object-fit:cover;}
+.two p{color:var(--mute);margin-top:8px;max-width:56ch}.phone p{margin:0}.note{font-size:14px!important}
+.calm{background:var(--hot);color:#1d0b06}.calm .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,72px);align-items:center}.calm p{font-size:18px}
+.about .in{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(28px,5vw,80px);align-items:center}
+.about img{display:block;width:100%;max-width:400px;border-radius:18px;aspect-ratio:4/5;object-fit:cover;object-position:50% 0}
+.about p{margin-top:16px;max-width:62ch}
+.join{background:var(--soft)}.join .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:center}
+.fear{background:var(--soft)}.fear .in,.people .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,72px);align-items:center}.fear p{font-size:18px}.fear p+p{margin-top:16px}
+.fear blockquote{margin:26px 0 0}.fear blockquote p{font:600 clamp(20px,2.1vw,27px)/1.35 Unbounded,sans-serif;letter-spacing:-.03em;margin-bottom:8px}
+.theme{background:#0d1230;color:#fff}.theme .open{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,80px);align-items:center}.theme .open p{margin-top:16px;max-width:60ch;color:#d5daf5}.theme .open .mono{margin:0 0 14px;color:#ff8f78}.theme .open .big{font-size:21px;line-height:1.5;color:#fff}.theme svg{width:100%;max-width:440px;margin:auto;display:block}
+.path{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:52px}.path li{background:#fff;color:#0d1230;border-radius:14px;padding:24px 20px;display:flex;flex-direction:column;gap:10px}.path p{color:#474d70;font-size:16px}.path .mono{color:#2746ff;font-weight:600}.path .out{margin-top:auto;padding-top:14px;border-top:1px solid #d9dcec;color:#0d1230}
+.why{background:var(--hot);color:#1d0b06;border-radius:14px;padding:clamp(24px,3vw,40px);margin-top:14px;display:grid;grid-template-columns:1fr 2fr;gap:14px 40px}.why h3{font-size:24px}.why p+p{margin-top:12px}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px}.tools>div{background:#1b2350;border-radius:14px;padding:clamp(22px,3vw,34px)}.tools h3{font-size:22px}.tools p{margin-top:10px;color:#d5daf5}
+.sub{margin:clamp(56px,7vw,96px) 0 18px}.next{margin-top:44px;border:1.5px solid #ffffff60;border-radius:14px;padding:22px 24px;color:#d5daf5}.next b{color:#fff}
+.now{background:var(--hot);color:#1d0b06}.now .top{display:grid;grid-template-columns:1.1fr .9fr;gap:20px clamp(20px,5vw,72px);align-items:end}.now h2{font-size:clamp(32px,5vw,68px);line-height:1.1}.now .top p{font-size:20px;line-height:1.5}
+.now ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}.now li{background:#1d0b06;color:#fff;border-radius:14px;padding:26px 24px}.now li h3{font:600 clamp(20px,1.9vw,25px)/1.25 Unbounded,sans-serif;letter-spacing:-.03em}.now li p{margin-top:12px;color:#ffe3dc}
+.first{background:var(--soft)}.first .in{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,72px);align-items:center}.first img{display:block;width:clamp(150px,21vw,270px);aspect-ratio:1;border-radius:50%;border:6px solid var(--blue);object-fit:cover}.first p{margin-top:16px;max-width:62ch;font-size:18px}
+.ai-lead{font-size:20px;line-height:1.5;max-width:64ch;color:#d5daf5}
+.both{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);margin-top:44px}.both p{margin-top:8px;color:#d5daf5}
+.people{background:var(--blue);color:#fff}.people p{margin-top:16px;max-width:58ch;color:#e6eaff}.people h3{margin-top:30px}.people h3+p{margin-top:8px}.people svg{width:100%;max-width:560px;margin:auto;display:block}
+.inc{list-style:none;margin-top:28px}.inc li{border-top:1px solid var(--mute);padding:13px 0;font-weight:800}
+.cost{background:var(--blue);color:#fff;border-radius:18px;padding:clamp(24px,4vw,48px)}.cost p{font-size:18px}.cost .sum{font:600 clamp(60px,8.5vw,112px)/1.15 Unbounded,sans-serif;letter-spacing:-.05em}.cost .rub{font-size:26px;font-weight:800}.cost hr{border:0;border-top:1px solid #ffffff70;margin:24px 0}.cost .btn{background:#fff;color:#0d1230;border-color:#fff;margin:24px 0 0;text-align:center}.cost .btn:hover{background:#e6ebff}
+.faq{margin-top:28px}details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:800;font-size:18px;padding:20px 40px 20px 0;position:relative;list-style:none}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:28px;line-height:1.5;color:var(--link)}details[open] summary::after{content:"−"}
+details p{color:var(--mute);padding-bottom:22px;max-width:68ch}
+footer{background:#0d1230;color:#fff;padding:40px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center}footer a{color:#fff;padding:8px 0}footer .logo{color:#fff}footer .logo small{color:#aeb5da}
+@media(max-width:960px){nav{display:none}.weeks,.path{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.hero .in,.fear .in,.people .in,.now .top,.now ol,.first .in,.tools,.theme .open,.why,.both,.rows,.two,.calm .in,.about .in,.join .in{grid-template-columns:minmax(0,1fr)}.phone{padding:18px}}
+@media(max-width:520px){.weeks,.path{grid-template-columns:minmax(0,1fr)}.acts .btn{flex:1 1 100%}header .in{gap:12px}.logo{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="in"><a class="logo" href="#top">love brain robots<small>клуб Димы Мацкевича</small></a>
+<nav aria-label="Разделы"><a href="#theme">Первый месяц</a><a href="#ai">ИИ</a><a href="#season">Сезон</a><a href="#chat">Чат</a><a href="#people">Люди</a><a href="#dima">Дима</a><a href="#faq">Вопросы</a></nav><a class="btn" href="#price">Цена</a></div></header>
+<main id="top">
+<section class="band hero"><div class="in"><div>
+<h1>Перемены легче проходить <mark>вместе</mark></h1>
+<p class="lead">Клуб Димы Мацкевича для тех, у кого меняется работа, привычки или картинка будущего. Он не про нейронки, он про жизнь. А нейронки помогают в ней разобраться. Тревоги становится меньше, любопытства больше.</p>
+<div class="acts"><a class="btn" href="#theme">Что будет в первый месяц</a><a class="btn line" href="#price">Сколько стоит</a></div>
+<p class="mono">первый сезон, камерный · 5 января – 5 апреля</p></div>
+<div class="pic"><img src="dima.jpg" alt="Дима Мацкевич в чёрной футболке на фоне зелени"><div class="tag"><b>Дима Мацкевич</b>ведёт клуб</div></div></div></section>
+
+<section class="band fear"><div class="in"><div><h2>Бояться перемен нормально</h2></div><div>
+<p>Мир меняется быстрее, чем мы успеваем привыкнуть. Страшно, что нейронки заберут работу. Страшно, что все уже умеют, а ты ещё нет. А друзья не понимают, о чём ты вообще.</p>
+<p>Прятаться от этого не хочется. Хочется людей рядом, с которыми можно выдерживать неопределённость, смотреть на новое с интересом и всё равно пробовать.</p>
+<blockquote><p>«я боюсь. я живой. я все равно делаю»</p><a href="https://t.me/Matskevich/438">Дима, из его канала</a></blockquote></div></div></section>
+<section class="band now" id="now"><div class="in"><div class="top"><h2>Почему именно сейчас</h2>
+<p>Старый год заканчивается, новый ещё пустой. Это редкий момент, когда можно остановиться, выдохнуть и выбрать, а не бежать дальше по инерции.</p></div>
+<ol><li><h3>Подвести итоги</h3><p>Увидеть, сколько всего ты прожил за год, и забрать с собой главное.</p></li>
+<li><h3>Отпустить старое</h3><p>Оставить в прошлом году планы, роли и «надо», которые давно не твои.</p></li>
+<li><h3>Двинуться вместе</h3><p>Войти в новый год с намерением и людьми рядом. В одиночку запал гаснет к февралю, вместе идти легче.</p></li></ol></div></section>
+<section class="band"><div class="in"><h2>С чем хочется выходить из клуба</h2><div class="rows">
+<div><h3>Меньше тревоги</h3><p>Оказывается, это происходит не только с тобой. Когда рядом люди в похожей точке, страх потихоньку превращается в «интересно, а что если».</p></div>
+<div><h3>Больше агентности</h3><p>Это ощущение, что ты можешь влиять на свою жизнь. Захотелось, попробовалось, получилось. Или не получилось, и тоже понятно почему)</p></div>
+<div><h3>То, что правда работает</h3><p>Приносим друг другу свои ритуалы, привычки, промпты и агентов. Забираешь то, что откликается, остальное спокойно оставляешь.</p></div>
+<div><h3>Жизнь целиком</h3><p>Работа, здоровье, саморегуляция, отношения, где жить и чем заниматься дальше. ИИ тут помощник, а в центре всё-таки ты.</p></div>
+</div></div></section>
+
+<section class="band first" id="first"><div class="in"><img src="dima-round.jpg" alt="Дима Мацкевич"><div><h2>Это первый сезон клуба, и он особенно камерный</h2>
+<p>Группа небольшая, поэтому Дима будет рядом больше: присутствовать, делиться тем, чем живёт сам, отвечать и разговаривать с вами. Больше контакта, меньше сцены.</p>
+<p>Для него это важно. Хочется не вещать на толпу, а узнать каждого и вместе заложить то, каким клуб станет дальше.</p></div></div></section>
+
+<section class="band theme" id="theme"><div class="in"><div class="open"><div>
+<p class="mono">тема первого месяца</p><h2>Попрощаться со старым годом и выбрать новый</h2>
+<p class="big">В январе цели пишут почти все, а к марту о них помнит только блокнот) Попробуем по-другому: сначала закончить старое, потом услышать себя, и только потом планировать.</p>
+<p>Что в уходящем году дало тебе энергию? Что давно отжило, а ты всё тащишь? Где ты двигаешься, а где просто бежишь, чтобы не отстать?</p>
+<p>За месяц проходим путь от итогов года до живого плана. Нейросеть рядом: задаёт вопросы, помнит твои ответы и помогает не бросить.</p></div>
+<svg viewBox="0 0 480 480" role="img" aria-label="Три круга: твой день внутри твоего года, твой год внутри работы и проектов"><circle cx="240" cy="240" r="232" fill="#2746ff"/><circle cx="240" cy="296" r="168" fill="#e6ebff"/><circle cx="240" cy="358" r="98" fill="#ff6a4d"/><g font-family="Manrope,sans-serif" font-weight="800" font-size="25" text-anchor="middle"><text x="240" y="82" fill="#fff">работа и проекты</text><text x="240" y="208" fill="#0d1230">твой год</text><text x="240" y="366" fill="#1d0b06">твой день</text></g></svg></div>
+<ol class="path">
+<li><span class="mono">шаг 1</span><h3>Попрощаться с годом</h3><p>Подводим итоги и отпускаем то, что закончилось. Помогает простая письменная практика по мотивам психолога Джеймса Пеннебейкера: 10 минут пишешь факты, 10 минут чувства и ещё 10 о том, как это влияет на тебя сейчас.</p><p class="out"><b>С чем выходишь:</b> понятно, что остаётся в старом году.</p></li>
+<li><span class="mono">шаг 2</span><h3>Услышать, чего хочешь</h3><p>Не «надо» и не «как у всех». Находим намерение на год и свои слова для него. Кому-то близка благодарность, кому-то личная молитва, кому-то одна строчка в заметках.</p><p class="out"><b>С чем выходишь:</b> намерение, в котором узнаёшь себя.</p></li>
+<li><span class="mono">шаг 3</span><h3>Собрать план</h3><p>Смотрим на все сферы жизни, а не только на работу. Выбираем немного, но своё, и раскладываем с ИИ до ближайшего шага. План должен помещаться в обычный вторник.</p><p class="out"><b>С чем выходишь:</b> план на год и фокус на три месяца.</p></li>
+<li><span class="mono">шаг 4</span><h3>Построить опору</h3><p>Даёшь себе пару небольших обещаний на месяц: пять минут медитации утром, день без гаджетов, своя практика. Когда работаешь с ИИ с утра до ночи, нервной системе нужна поддержка.</p><p class="out"><b>С чем выходишь:</b> ритм, который держит тебя, а не наоборот.</p></li></ol>
+<h2 class="sub" id="ai">Нейросети, которые сразу входят в твою жизнь</h2>
+<p class="ai-lead">Учимся не по лекциям, а на своём. Берёшь живую задачу, решаешь её вместе с ИИ и в тот же день пользуешься результатом.</p>
+<div class="tools"><div><h3>Своя система на весь год</h3><p>Построишь её сам, а мы поможем. Она помнит твоё намерение и планы, напоминает об обещаниях и ведёт маленькими шагами. Сезон закончится, а система останется с тобой.</p></div>
+<div><h3>Контекст о тебе</h3><p>ИИ задаёт вопросы и собирает, что тебе важно, как ты решаешь, где застреваешь. Чем больше он о тебе знает, тем точнее помогает, и не нужно каждый раз объяснять всё заново.</p></div>
+<div><h3>Готовые шаблоны</h3><p>Не начинаешь с пустого экрана. Берёшь промпты и заготовки, например для личного ИИ-коуча, и подстраиваешь под себя.</p></div>
+<div><h3>Живые примеры</h3><p>Покажем, что вообще можно сделать: подвести итоги года голосом, разобрать неделю, собрать бота, который спросит, как прошла твоя практика.</p></div></div>
+<div class="why"><h3>Сначала жизнь, потом работа</h3><div><p>Когда ты умеешь вести с ИИ свой день и свой год, это знание легко масштабировать. Тем же способом собираешь рабочие процессы, проект, команду или бизнес.</p></div></div>
+<div class="both"><div><h3>Дима как предприниматель</h3><p>Расскажет, как выбирает, куда идти, когда направлений бесконечно много. Как расставляет приоритеты, что отдаёт своим агентам и за что готов отвечать только сам.</p></div>
+<div><h3>Дима как человек</h3><p>Он любит порядок, но сам генерирует хаос, и честно об этом пишет. Поделится, как ИИ помогает ему не терять договорённости и освобождает время на близких. И почему чувствовать и любить он никому делегировать не собирается.</p></div></div>
+<p class="next"><b>А дальше?</b> У второго и третьего месяца будут свои темы. Расскажем о них позже, ближе к делу.</p>
+</div></section>
+
+<section class="band month" id="season"><div class="in"><h2>Три месяца вместе, у каждого своя тема</h2>
+<p class="lead">Сезон идёт с 5 января по 5 апреля. Сначала знакомимся, дальше встречаемся онлайн каждую неделю на час. Вот как выглядит месяц.</p>
+<ol class="weeks">
+<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><circle cx="60" cy="42" r="24" fill="#2746ff"/><circle cx="112" cy="42" r="8" fill="#ff6a4d"/><circle cx="138" cy="42" r="8" fill="#0d1230"/><circle cx="164" cy="42" r="8" fill="#0d1230"/></svg><span class="mono">неделя 1</span><h3>Встреча с Димой</h3><p>Дима открывает тему месяца и вдохновляет: как сам про неё думает, что пробует, где застрял. И говорит с вами вживую.</p></li>
+<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><path d="M42 18h70a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10H72L56 72V58H42a10 10 0 0 1-10-10V28a10 10 0 0 1 10-10z" fill="#ff6a4d"/><circle cx="152" cy="42" r="18" fill="#2746ff"/></svg><span class="mono">неделя 2</span><h3>Специальный гость</h3><p>Разговор с человеком, с которым Дима хочет вас познакомить. Гость делится опытом и отвечает на вопросы.</p></li>
+<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><circle cx="48" cy="42" r="18" fill="#0d1230"/><path d="M88 18h70a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10h-14v14L128 58H88a10 10 0 0 1-10-10V28a10 10 0 0 1 10-10z" fill="#ff6a4d"/></svg><span class="mono">неделя 3</span><h3>Ещё один гость</h3><p>Новое знакомство от Димы и другой взгляд на ту же тему. За сезон гостей будет шесть, имена объявим позже.</p></li>
+<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><g fill="#2746ff"><circle cx="100" cy="17" r="8"/><circle cx="128" cy="30" r="8"/><circle cx="128" cy="55" r="8"/><circle cx="72" cy="30" r="8"/><circle cx="72" cy="55" r="8"/></g><circle cx="100" cy="67" r="8" fill="#ff6a4d"/></svg><span class="mono">неделя 4</span><h3>Встреча участников</h3><p>Ведёт фасилитатор. Общаемся в кругах, пробуем коучинговые практики, делимся, что получилось и где буксуем.</p></li>
+</ol><div class="always"><span><b>Весь сезон:</b>сообщения Димы в чате</span><span>малые группы</span><span>random coffee</span><span>демо участников</span></div></div></section>
+
+<section class="band" id="chat"><div class="in"><h2>Между встречами жизнь идёт в чате</h2><div class="two">
+<div><div class="phone" aria-label="Пример сообщений Димы в чате"><img class="round" src="dima-round.jpg" alt="Кружочек от Димы"><div class="msg voice"><span class="play"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M2 1l13 8-13 8z" fill="#fff"/></svg></span><span class="wave" id="wave" aria-hidden="true"></span></div></div>
+<h3>Голосовые и кружочки от Димы</h3><p>Весь сезон Дима делится прямо в моменте. Нашёл что-то интересное, попробовал на себе, офигел, и первым делом рассказал клубу) Про нейросети, личные инсайты и прорывы, новые подходы к телу и голове.</p></div>
+<div><div class="phone" aria-label="Пример переписки с ботом random coffee"><div class="msg"><small>Бот random coffee</small>Привет! Знакомься, твоя пара на кофе: Лена. Она дизайнер и настраивает себе помощника для писем.</div><div class="msg me">Здорово, у меня как раз завал в почте</div><div class="msg"><small>Бот random coffee</small>Напиши ей и выберите время. Хватит и получаса.</div></div>
+<h3>Random coffee через бота</h3><p>Бот знакомит по два-три человека, а дальше вы сами: созвон, прогулка, кофе. Иногда один такой разговор даёт больше, чем месяц в общем чате.</p><p class="note">Лена и переписка на картинке придуманы для примера.</p></div>
+</div><div class="rows">
+<div><h3>Всё по полочкам</h3><p>В чате будут разделы: вопросы и ответы, анонсы и отдельное место для находок «а что, так можно было?»</p></div>
+<div><h3>Демо участников</h3><p>Здесь можно показать своё: бота, ритуал, подход, что угодно, что ты собрал и что работает. Даже если пока криво)</p></div>
+</div></div></section>
+
+<section class="band people" id="people"><div class="in"><div><h2>Сюда приходят за темой, а находят своих</h2>
+<p>В клубе собираются like-minded people. Им любопытно очень многое, не только технологии, и у них growth mindset: пробуют, падают, поднимаются и растут дальше.</p>
+<p>Клуб вырос из Brain, Love and Robots, и там мы это уже видели: завязалось несколько настоящих дружб и очень ценных контактов.</p>
+<h3>Малые группы</h3><p>Весь сезон работаем и в небольших группах. Там проще сказать как есть, быть услышанным и придумать что-то вместе.</p></div>
+<svg viewBox="0 0 520 440" role="img" aria-label="Участники клуба, собранные в три малые группы"><g fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="3"><circle cx="150" cy="130" r="82"/><circle cx="380" cy="150" r="96"/><circle cx="240" cy="335" r="78"/><path d="M231 143L285 142M184 206L207 264M325 229L290 276" stroke-dasharray="3 10" stroke-linecap="round" stroke-opacity=".9"/></g><g fill="#fff"><circle cx="150" cy="48" r="27"/><circle cx="380" cy="54" r="30"/><circle cx="318" cy="335" r="25"/><circle cx="430" cy="232" r="25"/></g><g fill="#ff6a4d"><circle cx="79" cy="171" r="30"/><circle cx="471" cy="120" r="27"/><circle cx="201" cy="403" r="27"/></g><g fill="#0d1230" stroke="#fff" stroke-width="3"><circle cx="221" cy="171" r="25"/><circle cx="289" cy="120" r="25"/><circle cx="330" cy="232" r="29"/><circle cx="201" cy="267" r="25"/></g></svg></div></section>
+
+<section class="band calm"><div class="in"><h2>Free space: бери столько, сколько нужно</h2><p>В каждый момент ты решаешь, сколько клуба тебе сейчас нужно, и не боишься что-то не успеть. Кто-то живёт в чате, кто-то тихо слушает и забирает одну мысль. Долгов и отстающих тут нет. К любой теме можно вернуться, когда она станет твоей.</p></div></section>
+
+<section class="band about" id="dima"><div class="in"><img src="dima-2.jpg" alt="Дима Мацкевич смотрит вдаль, прикрыв глаза рукой от солнца"><div><h2>Дима Мацкевич</h2>
+<p>Предприниматель, сооснователь и CEO Handl.ai. Давно интересуется нейронаукой и ведёт телеграм-канал о том, как связаны ИИ, предпринимательство и эмоции.</p>
+<p>Много пробует на себе, рассказывает как есть и заражает любопытством. Ему важно, чтобы с ИИ в жизни становилось больше человеческого: времени, контакта, радости. Для этого он и собирает клуб.</p>
+<p><a href="https://t.me/Matskevich">Канал Димы в Telegram</a></p></div></div></section>
+
+<section class="band join" id="price"><div class="in"><div><h2>Участие на весь сезон</h2>
+<p class="lead">Вступаешь сразу на три месяца. Этого хватает, чтобы познакомиться, попробовать на себе и заметить, что изменилось.</p>
+<ul class="inc"><li>Первый месяц: итоги года, намерение и план с ИИ</li><li>Ещё две темы, по одной на месяц</li><li>Своя ИИ-система на весь год</li><li>Готовые шаблоны и примеры</li><li>Камерная группа и больше контакта с Димой</li><li>12 онлайн-встреч по часу</li><li>6 разговоров со специальными гостями</li><li>Голосовые и кружочки от Димы</li><li>Малые группы, random coffee и демо</li><li>Чат участников</li></ul></div>
+<div class="cost"><p>Первый сезон, 3 месяца<br><b>5 января – 5 апреля</b></p><p class="sum">$270</p><p class="rub">24&nbsp;000&nbsp;₽</p><hr><p>Это <b>$90 в месяц</b> или <b>8&nbsp;000&nbsp;₽</b>.</p><a class="btn" href="https://t.me/lovebrainrobots_club_bot">Записаться через бота в Telegram</a></div></div></section>
+
+<section class="band" id="faq"><div class="in"><h2>Коротко о важном</h2><div class="faq">
+<details open><summary>Когда старт?</summary><p>5 января 2027 года. Сезон идёт три месяца, до 5 апреля.</p></details>
+<details><summary>Это клуб про нейросети?</summary><p>Это клуб про жизнь. ИИ здесь помощник: Дима им увлечён и показывает, как применять его к тому, что тебе важно.</p></details>
+<details><summary>Какие темы будут во втором и третьем месяце?</summary><p>Объявим позже. Точно знаем первую: итоги года, намерение и план.</p></details>
+<details><summary>Кто будет гостями?</summary><p>За сезон придут шесть гостей, по двое каждый месяц. Назовём их, когда всё подтвердим.</p></details>
+<details><summary>Сколько времени это займёт?</summary><p>Встреча на час раз в неделю. Чат, малые группы и random coffee добавляй по своим силам.</p></details>
+<details><summary>Нужно ли уметь программировать?</summary><p>Нет. Достаточно любопытства и одного живого дела, которое хочется сдвинуть. Всё техническое объясняем простыми словами.</p></details>
+</div></div></section></main>
+<footer><div class="in"><span class="logo">love brain robots<small>клуб Димы Мацкевича</small></span><span>что чувствуешь?)</span><a href="#season">Сезон</a><a href="#price">Цена</a><a href="https://t.me/Matskevich">Telegram Димы</a></div></footer>
+<script>{
+document.getElementById('wave').innerHTML=[30,55,80,45,95,60,35,70,100,50,75,40,60,90,45,65,30,50].map(h=>`<i style="height:${h}%"></i>`).join('');
+}</script>
+
+</body></html>
