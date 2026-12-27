@@ -44,7 +44,7 @@ header .btn{min-height:32px;padding:0 14px;font-size:14px;border-radius:7px;posi
 .rows{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,5vw,72px);margin-top:36px}
 .rows>div{border-top:1px solid var(--line);padding:24px 0 30px}.rows p{color:var(--mute);margin-top:8px;max-width:54ch}
 .month{background:var(--blue);color:#fff}.month .lead{color:#e0e5ff}
-.weeks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px;list-style:none}
+.weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px;list-style:none}
 .weeks li{background:#fff;color:#0d1230;border-radius:14px;padding:22px 20px 24px;display:flex;flex-direction:column;gap:10px}
 .weeks p{font-size:16px;line-height:1.5;color:#474d70}.weeks .mono{color:#2746ff;font-weight:600}
 .weeks svg{width:100%;height:84px;margin-bottom:4px;background:#e6ebff;border-radius:10px}
@@ -87,8 +87,8 @@ summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:28px;l
 details p{color:var(--mute);padding-bottom:22px;max-width:68ch}
 footer{background:#0d1230;color:#fff;padding:40px max(5vw,16px)}footer .in{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center}footer a{color:#fff;padding:8px 0}footer .logo{color:#fff}
 @media(max-width:1200px){header .logo small{display:none}}
-@media(max-width:960px){nav{display:none}.weeks,.path,.jan{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.hero .in,.fear .in,.people .in,.now .top,.now ol,.first .in,.tools,.theme .open,.why,.both,.rows,.two,.calm .in,.about .in,.join .in{grid-template-columns:minmax(0,1fr)}.phone{padding:18px}}
+@media(max-width:960px){nav{display:none}.path,.jan{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.hero .in,.fear .in,.people .in,.now .top,.now ol,.weeks,.first .in,.tools,.theme .open,.why,.both,.rows,.two,.calm .in,.about .in,.join .in{grid-template-columns:minmax(0,1fr)}.phone{padding:18px}}
 @media(max-width:520px){.weeks,.path,.jan{grid-template-columns:minmax(0,1fr)}.acts .btn{flex:1 1 100%}header .in{gap:12px;min-height:44px}.logo{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
@@ -151,12 +151,11 @@ footer{background:#0d1230;color:#fff;padding:40px max(5vw,16px)}footer .in{displ
 </div></section>
 
 <section class="band month" id="season"><div class="in"><h2>Три месяца вместе, у каждого своя тема</h2>
-<p class="lead">Сезон идёт с 5 января по 5 апреля. Начинаем звонком-открытием с Димой, дальше встречаемся онлайн каждую неделю на час. Вот как выглядит месяц.</p>
+<p class="lead">Сезон идёт с 5 января по 5 апреля. Начинаем звонком-открытием с Димой, дальше встречаемся онлайн на час. За сезон 12 встреч клуба, и они разные.</p>
 <ol class="weeks">
-<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><circle cx="60" cy="42" r="24" fill="#2746ff"/><circle cx="112" cy="42" r="8" fill="#ff6a4d"/><circle cx="138" cy="42" r="8" fill="#0d1230"/><circle cx="164" cy="42" r="8" fill="#0d1230"/></svg><span class="mono">неделя 1</span><h3>Встреча с Димой</h3><p>Дима открывает тему месяца и вдохновляет: как сам про неё думает, что пробует, где застрял. И говорит с вами вживую.</p></li>
-<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><path d="M42 18h70a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10H72L56 72V58H42a10 10 0 0 1-10-10V28a10 10 0 0 1 10-10z" fill="#ff6a4d"/><circle cx="152" cy="42" r="18" fill="#2746ff"/></svg><span class="mono">неделя 2</span><h3>Специальный гость</h3><p>Разговор с человеком, с которым Дима хочет вас познакомить. Гость делится опытом и отвечает на вопросы.</p></li>
-<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><circle cx="48" cy="42" r="18" fill="#0d1230"/><path d="M88 18h70a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10h-14v14L128 58H88a10 10 0 0 1-10-10V28a10 10 0 0 1 10-10z" fill="#ff6a4d"/></svg><span class="mono">неделя 3</span><h3>Ещё один гость</h3><p>Новое знакомство от Димы и другой взгляд на ту же тему. За сезон гостей будет шесть, имена объявим позже.</p></li>
-<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><g fill="#2746ff"><circle cx="100" cy="17" r="8"/><circle cx="128" cy="30" r="8"/><circle cx="128" cy="55" r="8"/><circle cx="72" cy="30" r="8"/><circle cx="72" cy="55" r="8"/></g><circle cx="100" cy="67" r="8" fill="#ff6a4d"/></svg><span class="mono">неделя 4</span><h3>Встреча участников</h3><p>Ведёт фасилитатор. Общаемся в кругах, пробуем коучинговые практики, делимся, что получилось и где буксуем.</p></li>
+<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><circle cx="60" cy="42" r="24" fill="#2746ff"/><circle cx="112" cy="42" r="8" fill="#ff6a4d"/><circle cx="138" cy="42" r="8" fill="#0d1230"/><circle cx="164" cy="42" r="8" fill="#0d1230"/></svg><h3>С Димой</h3><p>Дима открывает тему месяца и вдохновляет: как сам про неё думает, что пробует, где застрял. И говорит с вами вживую.</p></li>
+<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><path d="M42 18h70a10 10 0 0 1 10 10v20a10 10 0 0 1-10 10H72L56 72V58H42a10 10 0 0 1-10-10V28a10 10 0 0 1 10-10z" fill="#ff6a4d"/><circle cx="152" cy="42" r="18" fill="#2746ff"/></svg><h3>Со специальными гостями</h3><p>Разговор с людьми, с которыми Дима хочет вас познакомить. Они делятся опытом, показывают свой взгляд на тему и отвечают на вопросы.</p></li>
+<li><svg viewBox="0 0 200 84" aria-hidden="true"><rect width="200" height="84" rx="10" fill="#e6ebff"/><g fill="#2746ff"><circle cx="100" cy="17" r="8"/><circle cx="128" cy="30" r="8"/><circle cx="128" cy="55" r="8"/><circle cx="72" cy="30" r="8"/><circle cx="72" cy="55" r="8"/></g><circle cx="100" cy="67" r="8" fill="#ff6a4d"/></svg><h3>С фасилитатором</h3><p>Встреча для самих участников. Общаемся в кругах, пробуем коучинговые практики, делимся, что получилось и где буксуем.</p></li>
 </ol><div class="always"><span><b>Весь сезон:</b>сообщения Димы в чате</span><span>малые группы</span><span>random coffee</span><span>демо участников</span></div></div></section>
 
 <section class="band" id="chat"><div class="in"><h2>Между встречами жизнь идёт в чате</h2><div class="two">
@@ -184,7 +183,7 @@ footer{background:#0d1230;color:#fff;padding:40px max(5vw,16px)}footer .in{displ
 
 <section class="band join" id="price"><div class="in"><div><h2>Вступить в клуб</h2>
 <p class="lead">Лучше всего идти на весь сезон. Трёх месяцев хватает, чтобы познакомиться, попробовать на себе и заметить, что изменилось.</p>
-<ul class="inc"><li>Первый месяц: итоги года, намерение и план с ИИ</li><li>Каждый месяц новая тема</li><li>Своя ИИ-система на весь год</li><li>Готовые шаблоны и примеры</li><li>Звонок-открытие с Димой 5 января</li><li>Онлайн-встречи каждую неделю</li><li>Разговоры со специальными гостями</li><li>Голосовые и кружочки от Димы</li><li>Двойки, тройки, мини-группы и random coffee</li><li>Чат участников</li></ul></div>
+<ul class="inc"><li>Первый месяц: итоги года, намерение и план с ИИ</li><li>Каждый месяц новая тема</li><li>Своя ИИ-система на весь год</li><li>Готовые шаблоны и примеры</li><li>Звонок-открытие с Димой 5 января</li><li>12 встреч клуба за сезон: с Димой, с гостями и с фасилитатором</li><li>Голосовые и кружочки от Димы</li><li>Двойки, тройки, мини-группы и random coffee</li><li>Чат участников</li></ul></div>
 <div><div class="cost"><p><b>Сезон, 3 месяца</b><br>5 января – 5 апреля</p><p class="sum">24&nbsp;000&nbsp;₽</p><p class="rub">$270</p><a class="btn" href="https://t.me/lovebrainrobots_club_bot">Занять место</a></div>
 <div class="cost try"><p>Хочется присмотреться, 1 месяц</p><p class="rub">9&nbsp;800&nbsp;₽ / $110</p><a class="btn line" href="https://t.me/lovebrainrobots_club_bot">Вступить на месяц</a></div></div></div></section>
 
@@ -193,8 +192,8 @@ footer{background:#0d1230;color:#fff;padding:40px max(5vw,16px)}footer .in{displ
 <details><summary>Сколько мест?</summary><p>Не больше 70.</p></details>
 <details><summary>Это клуб про нейросети?</summary><p>Это клуб про жизнь. ИИ здесь помощник: Дима им увлечён и показывает, как применять его к тому, что тебе важно.</p></details>
 <details><summary>Какие темы будут во втором и третьем месяце?</summary><p>Объявим позже. Точно знаем первую: итоги года, намерение и план.</p></details>
-<details><summary>Кто будет гостями?</summary><p>За сезон придут шесть гостей, по двое каждый месяц. Назовём их, когда всё подтвердим.</p></details>
-<details><summary>Сколько времени это займёт?</summary><p>Встреча на час раз в неделю. Чат, малые группы и random coffee добавляй по своим силам.</p></details>
+<details><summary>Кто будет гостями?</summary><p>Люди, с которыми Дима хочет вас познакомить. Назовём их, когда всё подтвердим.</p></details>
+<details><summary>Сколько времени это займёт?</summary><p>12 встреч за сезон, каждая по часу. Чат, малые группы и random coffee добавляй по своим силам.</p></details>
 <details><summary>Нужно ли уметь программировать?</summary><p>Нет. Достаточно любопытства и одного живого дела, которое хочется сдвинуть. Всё техническое объясняем простыми словами.</p></details>
 </div></div></section></main>
 <footer><div class="in"><span class="logo">Brain Love and Robots<small>клуб Димы Мацкевича</small></span><span>что чувствуешь?)</span><a href="#season">Сезон</a><a href="#price">Цена</a><a href="https://t.me/Matskevich">Telegram Димы</a></div></footer>
